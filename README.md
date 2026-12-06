@@ -152,3 +152,11 @@ Kiểm tra thay đổi: `node online-server/build.mjs`, `node online-server/test
 ### Tự vào phòng thi 3D
 
 Tài khoản đã xác minh, khi mở `#online`, được tự xếp vào phòng đang mở và cho vào trực tiếp. Ưu tiên phòng đang chờ bắt đầu, rồi phòng thi chính trước lượt vui học; nếu chỉ có phòng đang thi thì vào phòng đó. Không tự vào phòng dùng mã hoặc thay thế lời mời phòng cụ thể. Chưa có phòng thì xem lịch và tự vào khi phòng mở trong lúc vẫn ở mục thi. Rời phòng sẽ giữ con ở trang lịch; chuyển sang mục khác rồi quay lại mới bật tự vào lần nữa. Phản hồi đến chậm sau khi đổi mục/thoát tài khoản không đưa con trở lại phòng và chỗ ngồi đã nhận được giải phóng. Khi trình duyệt chặn âm thanh tự phát, con có thể bấm “Nghe lại đề” để bật giọng cô.
+
+### Giao diện lớp học đồng bộ · Tháng 12/2026
+
+Trang đăng nhập và trang học tập dùng chung hình cô Mi A áo dài, tông xanh bảng và gỗ sáng với phòng thi. Trang chính tập trung vào bài trên lớp, kế hoạch cá nhân và các mục học/thi. Menu điện thoại thu gọn, giữ nút thoát tài khoản và tin nhắn dễ sử dụng.
+
+Phòng thi có bảng xanh lớn phủ chiều ngang, cô Mi A cạnh bảng, dãy bàn gỗ 3D và bảng điểm cuộn ở phía dưới. Nội dung sách, câu hỏi, cách chấm điểm và quy tắc truy cập được giữ nguyên.
+
+Ảnh minh họa dùng tài khoản kiểm tra riêng: `docs/screenshots/portal-draft/` và `docs/screenshots/exam-room-draft/`. Kiểm tra giao diện: `node scripts/verify-portal-browser.cjs`, `node scripts/verify-daytime-browser.cjs`, `node scripts/verify-logout-browser.cjs` (cần Playwright/Chromium).
